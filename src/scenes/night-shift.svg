@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="556" viewBox="0 0 468 556" fill="none">
+  <title>Night Shift</title>
+  <desc>A desk lamp warms a cream-colored homelab. An orange tabby sleeps with a paw over the edge. When SSH connects, the little CRT smiles and the black cat tips its head toward the socket.</desc>
+  <style>
+    .night-breath { animation: night-breath 4.4s ease-in-out infinite; transform-origin: 150px 184px }
+    @keyframes night-breath { 50% { transform: scale(1.018,1.055) } }
+    .night-tip { animation: night-tip 6.2s ease-in-out infinite; transform-origin: 200px 167px }
+    @keyframes night-tip { 0%,68%,100% { transform: rotate(0) } 78% { transform: rotate(-6deg) } 87% { transform: rotate(2deg) } }
+    .night-head { animation: night-listen 2.9s ease-in-out var(--connect,4s) both; transform-origin: 288px 132px }
+    @keyframes night-listen { 0%,100% { transform: rotate(0) } 12% { transform: translateY(-4px) rotate(-13deg) } 55% { transform: rotate(-10deg) } }
+    .night-eyes { animation: night-open .23s ease-out var(--connect,4s) backwards; transform-origin: 278px 106px }
+    @keyframes night-open { from { transform: scaleY(.04) } }
+    .night-blink { animation: night-blink 6.3s ease-in-out calc(var(--connect,4s) + 1.8s) infinite; transform-origin: 278px 106px }
+    @keyframes night-blink { 0%,94%,100% { transform: scaleY(1) } 96% { transform: scaleY(.07) } }
+    .night-turbine { animation: night-turn 4.8s linear infinite }
+    @keyframes night-turn { to { transform: rotate(360deg) } }
+    .night-crt { animation: night-boot .5s ease-out var(--connect,4s) backwards; transform-origin: 153px 237px }
+    @keyframes night-boot { 0% { opacity: 0; transform: scaleY(.05) } 55% { opacity: 1; transform: scaleY(1.1) } }
+    .night-power { animation: night-power 3.8s ease-in-out infinite }
+    @keyframes night-power { 50% { opacity: .55 } }
+    .night-snore { opacity: 0; animation: night-snore 4.4s ease-out infinite }
+    @keyframes night-snore { 0%,12% { opacity: 0; transform: translate(0,0) } 28% { opacity: .85 } 76%,100% { opacity: 0; transform: translate(-13px,-18px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } .motion { display: none } }
+  </style>
+  <defs>
+    <radialGradient id="night-pool">
+      <stop stop-color="#e9a466" stop-opacity=".28"/><stop offset=".56" stop-color="#c58b83" stop-opacity=".12"/><stop offset="1" stop-color="#ba918a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night-light" x1="354" y1="75" x2="205" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffdda0" stop-opacity=".24"/><stop offset=".72" stop-color="#edd29d" stop-opacity=".06"/><stop offset="1" stop-color="#edd29d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="night-shell" x1="80" y1="186" x2="325" y2="468" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff0c9"/><stop offset=".47" stop-color="#eddbb5"/><stop offset="1" stop-color="#baae9e"/>
+    </linearGradient>
+    <linearGradient id="night-glass" x1="105" y1="211" x2="199" y2="267" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#335957"/><stop offset=".55" stop-color="#1a393d"/><stop offset="1" stop-color="#152b35"/>
+    </linearGradient>
+    <pattern id="night-scan" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h6" stroke="#a4f8d0" opacity=".10"/>
+    </pattern>
+    <path id="night-blade" d="M-3-3C-14-5-17-14-13-19C-5-21 0-12 1-5Z"/>
+    <g id="night-drive" stroke="#293335" stroke-linejoin="round">
+      <rect width="46" height="47" rx="6" fill="#5b756e" stroke-width="3"/>
+      <path d="M5 10V7q0-2 3-2h29" stroke="#a5b7a3" stroke-width="2" stroke-linecap="round"/>
+      <path d="M10 16h26m-26 5h26" stroke="#344943" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="7" y="30" width="32" height="9" rx="3" fill="#30413e" stroke-width="1.5"/>
+      <path d="M12 34h14" stroke="#93b09a" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="night-screw" stroke-linecap="round">
+      <circle r="4" fill="#c1b59c" stroke="#716e65" stroke-width="1.2"/><path d="M-1.5 1.5l3-3" stroke="#6c6a61" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <ellipse cx="240" cy="250" rx="224" ry="248" fill="url(#night-pool)"/>
+  <path d="M327 77L12 436Q166 500 447 467L391 93Z" fill="url(#night-light)"/>
+  <!-- The lamp arm passes behind the cabinet and bolts to the back of the desk. -->
+  <g stroke="#202432" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M397 463l28-300-39-107 8-4 45 109-28 303Z" fill="#576969"/>
+    <path d="M433 161l-28 294m26-296-37-94" stroke="#a5a893" stroke-width="2"/>
+    <circle cx="431" cy="163" r="9" fill="#e6b576"/><circle cx="431" cy="163" r="3" fill="#465555" stroke-width="1.5"/>
+    <path d="M377 51l7-13q3-6 9-2l9 6q4 3 1 8l-8 12" fill="#9f7256"/>
+    <path d="M326 78c11-28 30-45 52-40 19 4 22 24 17 53Z" fill="#d58e58"/>
+    <path d="M343 66q16-24 33-22" stroke="#f5c18b" stroke-width="3"/>
+    <path d="M324 76q28-2 74 13l-1 7q-40-3-75-15Z" fill="#ffe3a0"/>
+    <path d="M377 471q1-9 12-10l26-2q13 2 16 12" fill="#667b74"/>
+  </g>
+
+  <!-- Rounded maple desk edge, with grain following its bevel. -->
+  <ellipse cx="231" cy="501" rx="207" ry="19" fill="#050610" opacity=".55"/>
+  <path d="M19 472l44-18 352-1 33 14-28 21-377 1Z" fill="#bb8b70" stroke="#272634" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M19 472q198 5 429-5v10l-29 20q-191 5-394-4Z" fill="#795649" stroke="#272634" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M28 476q179 5 385-2m-348 10q26 1 50 0m264 1 32-1" stroke="#e2ad83" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="224" cy="468" rx="171" ry="10" fill="#3d3736" opacity=".45"/>
+
+  <g stroke="#293335" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M72 446l6 20q1 5 8 5h30q7 0 8-8l2-17m153-1 3 18q1 6 7 6h28q7-1 9-8l2-16m24-3 3 13 18-2 4-15" fill="#42534f" stroke-width="4"/>
+    <path d="M59 190l31-21q9-6 24-6h231q12 0 22 9l20 17-28 23Z" fill="#f3e3bd" stroke-width="4.5"/>
+    <path d="M340 190l25-14q19 5 21 28v220q0 16-16 23l-36 10Z" fill="#87978a" stroke-width="4.5"/>
+    <path d="M372 201q6-7 7 5v217q0 12-12 16" stroke="#b4bdab" stroke-width="2.5"/>
+    <path d="M353 299l15-7m-15 15 15-7m-15 15 15-7m-15 15 15-7m-15 15 15-7m-15 15 15-7" stroke="#4a6059" stroke-width="3"/>
+    <rect x="50" y="182" width="296" height="274" rx="24" fill="url(#night-shell)" stroke-width="5"/>
+    <path d="M58 205q1-15 19-16h244M59 433q1 13 16 15h248" stroke="#fff2cf" stroke-width="3"/>
+    <path d="M66 286h264m-264 87h264" stroke="#897f6f" stroke-width="2.5"/>
+    <path d="M67 289h262m-262 87h262" stroke="#fff1d1" stroke-width="2"/>
+    <use href="#night-screw" x="67" y="200"/><use href="#night-screw" x="329" y="200"/>
+    <use href="#night-screw" x="67" y="439"/><use href="#night-screw" x="329" y="439"/>
+
+    <!-- Dark CRT gasket, convex glass and its two phosphor eyes. -->
+    <rect x="73" y="202" width="159" height="72" rx="16" fill="#ac9f86" stroke-width="3"/>
+    <path d="M82 217q1-9 13-10 56-4 116 0 12 0 13 11 3 17-1 37-1 10-13 11-61 4-116 0-12-1-12-11-3-20 0-38Z" fill="url(#night-glass)" stroke-width="4"/>
+    <path d="M94 214q27-3 46-2l-46 38q-5 2-6-4v-21q0-8 6-11Z" fill="#cad9b5" opacity=".09" stroke="none"/>
+    <path d="M92 216q49-5 115-1M94 260q48 3 113 0" stroke="#789b86" opacity=".48" stroke-width="1.5"/>
+    <rect x="91" y="214" width="123" height="45" rx="9" fill="url(#night-scan)" stroke="none"/>
+    <g class="night-crt" stroke="#abf6c8" stroke-width="4">
+      <path d="M114 232v7m29-7v7" stroke-width="5"/>
+      <path d="M124 245q5 5 11-1" stroke-width="2.5"/>
+      <path d="M171 239h7l4-7 5 14 5-10 3 3h10" stroke-width="2"/>
+    </g>
+    <circle cx="278" cy="238" r="33" fill="#c4b59a" stroke-width="3"/>
+    <circle cx="278" cy="238" r="27" fill="#283b3b" stroke="#ede0b8" stroke-width="3"/>
+    <g transform="translate(278 238)">
+      <g class="night-turbine" fill="#809787" stroke="#405951" stroke-width="1.2">
+        <use href="#night-blade"/><use href="#night-blade" transform="rotate(72)"/><use href="#night-blade" transform="rotate(144)"/><use href="#night-blade" transform="rotate(216)"/><use href="#night-blade" transform="rotate(288)"/>
+      </g>
+      <circle r="6" fill="#d8c8a9" stroke-width="2"/>
+    </g>
+    <path d="M259 218q19-16 38 1" stroke="#e5d7b2" stroke-width="2"/>
+    <path class="motion" data-activity="gpu" d="M87 273h48" opacity="0" stroke="#93f5c1" stroke-width="4"/>
+
+    <rect x="73" y="305" width="43" height="49" rx="9" fill="#dbb482" stroke="#857660" stroke-width="2.5"/>
+    <circle cx="94.5" cy="329" r="13" fill="#514b42" stroke-width="2.5"/>
+    <circle cx="94.5" cy="329" r="9" fill="#d89564" stroke-width="1.5"/>
+    <path d="M94.5 329l5-5" stroke="#ffdfaa" stroke-width="2.5"/>
+    <use href="#night-drive" x="132" y="305"/><use href="#night-drive" x="184" y="305"/><use href="#night-drive" x="236" y="305"/>
+    <rect x="298" y="309" width="17" height="42" rx="8.5" fill="#4d5f55" stroke-width="2"/>
+    <circle class="night-power" cx="306.5" cy="320" r="4.2" fill="#a6e8ae" stroke="none"/>
+    <circle cx="306.5" cy="338" r="3.4" fill="#d4a579" stroke="none"/>
+    <g class="motion" data-activity="k3s" opacity="0" stroke="#b4ffcd" stroke-width="3">
+      <path d="M144 339h14m38 0h14m38 0h14"/><circle cx="306.5" cy="320" r="5.5" stroke="none" fill="#deffe2"/>
+    </g>
+
+    <rect x="75" y="389" width="174" height="39" rx="7" fill="#c3b59c" stroke="#968b76" stroke-width="2"/>
+    <path d="M86 398h152m-152 6h152m-152 6h152m-152 6h152" stroke="#79796c" stroke-width="2.5"/>
+    <rect x="261" y="390" width="57" height="36" rx="5" fill="#66796b" stroke-width="2"/>
+    <path d="M270 414v-6m8 6v-12m8 12v-9m8 9v-15m8 15v-11m8 11v-7" stroke="#cfe7ba" stroke-width="3"/>
+    <path class="motion" data-activity="monitor" d="M268 420h42" stroke="#bbffd1" stroke-width="3" opacity="0"/>
+    <!-- Left-angle network plug. The SSH packets land at the mouth of this jack. -->
+    <path d="M42 291h15l7 5v9l-8 5H42Z" fill="#677b70" stroke-width="3"/>
+    <circle data-socket="" cx="44" cy="300" r="6" fill="#233939" stroke="#b3d4b2" stroke-width="2"/>
+  </g>
+
+  <!-- The black cat's head is separate so it can listen without moving its paws. -->
+  <ellipse cx="279" cy="177" rx="48" ry="7" fill="#716d64" opacity=".50"/>
+  <g stroke="#242332" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 165q23 12 34-2c7-9 3-20 11-28 6-6 14-2 12 5-2 6-8 6-8 17-1 22-18 34-48 22" fill="#353443" stroke="#aaa3ac" stroke-width="5.5"/>
+    <path d="M300 165q23 12 34-2c7-9 3-20 11-28 6-6 14-2 12 5-2 6-8 6-8 17-1 22-18 34-48 22" fill="#353443" stroke-width="2.7"/>
+    <path d="M249 171q-5-24 8-42 11-18 32-16 30 3 35 40 3 16-8 22-18 8-60 4Z" fill="#383644" stroke="#a69dab" stroke-width="3"/>
+    <path d="M287 126q21 4 23 31 0 13-11 18h14q10-3 8-17-3-27-19-35Z" fill="#292935" stroke="none"/>
+    <path d="M253 152q-5 10-7 17-7 1-8 6-1 5 8 5h13l7-20m9 0-2 14q-5 0-6 5h18q6 0 8-7" fill="#494353" stroke-width="2.6"/>
+    <path d="M246 177l1-4m4 5 2-4m22 3 2-3" stroke="#958899" stroke-width="1.5"/>
+    <g class="night-head">
+      <path d="M246 93q-8-13-7-34 .4-5 5-2l21 14q11-5 24-3l18-15q4-3 5 3 2 15-1 30 10 9 7 23-3 17-22 24-24 10-44-3-15-11-11-24Z" fill="#3b3849" stroke="#b9aebb" stroke-width="3.2"/>
+      <path d="M244 64q1 11 6 18l9-7Z" fill="#a7818e" stroke="none"/>
+      <path d="M305 62l-10 11 10 5Z" fill="#a7818e" stroke="none"/>
+      <path d="M251 88q6-6 15-5m20-2q8-3 14 0" stroke="#766b80" stroke-width="2.2"/>
+      <path d="M249 105q9 5 18-1m11-2q9 5 18-1" stroke="#201f2d" stroke-width="3"/>
+      <g class="night-eyes"><g class="night-blink" stroke-width="2.3">
+        <ellipse cx="257" cy="104" rx="10" ry="10.5" fill="#e3e8af"/><ellipse cx="286" cy="102" rx="11" ry="11.5" fill="#e3e8af"/>
+        <ellipse cx="254" cy="106" rx="4" ry="6" fill="#282a32" stroke="none"/><ellipse cx="282" cy="104" rx="4.5" ry="6.5" fill="#282a32" stroke="none"/>
+        <circle cx="255" cy="103" r="1.8" fill="#fff8db" stroke="none"/><circle cx="283" cy="101" r="2" fill="#fff8db" stroke="none"/>
+      </g></g>
+      <path d="M267 115q5-2 9-1l-4 4Z" fill="#dda2a0" stroke-width="1.1"/>
+      <path d="M272 118q0 5-5 5m5-5q1 4 5 3" stroke="#a091a5" stroke-width="1.5"/>
+      <path d="M254 115l-17-3m16 8-15 3m57-11 18-5m-17 10 18-1" stroke="#c0b2bd" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- The tabby's hanging paw stays planted while its back rises and falls. -->
+  <ellipse cx="155" cy="183" rx="73" ry="8" fill="#756c5d" opacity=".45"/>
+  <g stroke="#543b39" stroke-linejoin="round" stroke-linecap="round">
+    <g class="night-breath">
+      <path d="M105 165q0-30 32-42 24-10 48 0 26 10 30 33 3 23-22 28-57 10-83-2Z" fill="#e69a58" stroke-width="3.8"/>
+      <path d="M150 121q9 7 7 19 8-6 5-20m8 1q8 6 7 18 7-6 5-15m8 5q6 5 5 13 6-3 5-8" fill="#ae684b" stroke="none"/>
+      <path d="M156 178q35 0 48-12" stroke="#f7c486" stroke-width="4"/>
+    </g>
+    <path d="M170 173q16-8 21 4l-2 23q-1 8-10 8-10-1-10-10l1-14" fill="#e9a369" stroke-width="3"/>
+    <path d="M170 192q5 3 10 2m-3 9v-4m6 5 1-4" stroke="#ad6a4d" stroke-width="2"/>
+    <g class="night-tip">
+      <path d="M199 155c18-6 28 10 21 22-8 13-26 13-37 8-6-4-4-10 2-11 9-1 17 3 19-3 2-4-1-6-5-6" fill="#eaa361" stroke-width="3.6"/>
+      <path d="M214 159q-2 5-5 7m9 1q-2 6-7 8m-5 3 2 6m-13-6 1 6" stroke="#ab644a" stroke-width="3"/>
+    </g>
+    <path d="M84 157q-5-11-3-28 0-4 4-2l18 10q9-3 16-2l14-10q4-3 5 2l1 18q11 10 7 23-5 16-29 18-22 2-34-9-8-8 1-20Z" fill="#efa966" stroke-width="3.8"/>
+    <path d="M85 133l3 13 9-7m35-7-8 6 9 5" fill="#cd8779" stroke="none"/>
+    <path d="M102 138l4 8 3-9m4 0 2 8 5-8" fill="#b26a4a" stroke="none"/>
+    <path d="M84 168q4-7 14-5 7 1 10 5 5-6 15-7 12-1 14 7 2 10-13 13-22 7-36-2Z" fill="#f9d19c" stroke="none"/>
+    <path d="M87 158q5 5 11 1m16-1q7 4 13-3" stroke-width="2.8"/>
+    <path d="M100 165q4-2 8 0l-3 4Z" fill="#af6860" stroke-width="1.2"/>
+    <path d="M105 169q0 4-4 4m4-4q1 3 4 2m-17-4-14-2m14 6-14 2m46-8 14-4" stroke-width="1.4"/>
+    <path d="M108 178q12-5 20 1 4 4 1 9-2 3-8 3h-16q-6-1-5-6 1-4 8-7Z" fill="#f4bb80" stroke-width="2.8"/>
+    <path d="M108 188l2-4m5 5 2-4" stroke="#bd805c" stroke-width="1.6"/>
+  </g>
+  <g class="night-snore" stroke="#ebcd9d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 143l6-2-4 8 7-2m-18-13 7-2-5 9 8-2"/>
+  </g>
+</svg>

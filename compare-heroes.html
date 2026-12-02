@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homelab animation comparison</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.45 Inter, system-ui, sans-serif; color: #eaedf3; background: #0d1117; }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; max-width: 1080px; padding: clamp(14px, 3vw, 32px); }
+    header, fieldset, .controls, .playback { display: flex; align-items: center; flex-wrap: wrap; }
+    header { justify-content: space-between; gap: .75rem 1.5rem; margin: 0 0 1rem; }
+    h1 { font-size: 1.15rem; font-weight: 600; margin: 0; }
+    fieldset { border: 0; margin: 0; padding: 0; gap: .35rem; }
+    .controls { gap: .6rem 1.1rem; }
+    .playback { gap: .35rem; }
+    legend, input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    label span, button { display: inline-block; padding: .4rem .7rem; font: inherit; font-size: .875rem; border: 1px solid #404753; border-radius: .45rem; cursor: pointer; }
+    label span { color: #c6cbd3; }
+    input:checked + span, button[aria-pressed="true"] { color: #e5dcff; border-color: #a58ed6; background: #302943; }
+    input:focus-visible + span, button:focus-visible { outline: 2px solid #8bdfd5; outline-offset: 2px; }
+    button { background: transparent; color: #d3e5e3; }
+    button:hover, label:hover span { border-color: #c1b0e1; }
+    img { display: block; width: 100%; height: auto; }
+    /* Crop the same running image so switching scale preserves the moment. */
+    .close-up { position: relative; width: min(100%, 520px); aspect-ratio: 520 / 608; margin-inline: auto; overflow: hidden; border-radius: 1rem; }
+    .close-up img { position: absolute; width: calc(1280 / 520 * 100%); left: calc(-755 / 520 * 100%); top: calc(-105 / 608 * 100%); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Homelab animation</h1>
+    <div class="controls">
+      <fieldset>
+        <legend>Choose a scene</legend>
+        <label><input type="radio" name="scene" value="hero" data-alt="Original isometric homelab rack with a sleeping orange tabby and a black cat that wakes up."><span>Original</span></label>
+        <label><input type="radio" name="scene" value="hero-night-shift" data-alt="Night Shift. An orange tabby naps on a cream server under a desk lamp. When SSH connects, the CRT smiles and the black cat tilts its head."><span>Night Shift</span></label>
+        <label><input type="radio" name="scene" value="hero-packet-panic" data-alt="Packet Panic. An SSH packet startles the fluffy black kitten awake. She jumps, sits back on her haunches and gives you a puzzled head tilt. The orange tabby sleeps through it with its cheek on a folded foreleg. Its hind paw and the tip of its striped tail hang over the front edge."><span>Packet Panic</span></label>
+        <label><input type="radio" name="scene" value="hero-packet-panic-belly-up-classic" data-alt="Packet Panic — Belly Up with the original kitten. The orange tabby snores on its back while the original Packet Panic kitten startles at the SSH beep, jumps and sits down." checked><span>Belly Up · Original Kitten</span></label>
+      </fieldset>
+      <div class="playback">
+        <button type="button" id="zoom" aria-pressed="false" aria-controls="frame">Rack close-up</button>
+        <button type="button" id="replay">Replay</button>
+      </div>
+    </div>
+  </header>
+  <main id="frame">
+    <img id="hero" src="assets/hero-packet-panic-belly-up-classic.svg" width="1280" height="830" alt="Packet Panic — Belly Up with the original kitten. The orange tabby snores on its back while the original Packet Panic kitten startles at the SSH beep, jumps and sits down.">
+  </main>
+  <script>
+    const controls = document.querySelector('fieldset');
+    const hero = document.querySelector('#hero');
+    const frame = document.querySelector('#frame');
+    const zoom = document.querySelector('#zoom');
+    let playCount = 0;
+    function play() {
+      const scene = controls.querySelector('input:checked');
+      hero.alt = scene.dataset.alt;
+      // A distinct image URL restarts both the CSS and SMIL timelines.
+      hero.src = `assets/${scene.value}.svg?play=${++playCount}`;
+    }
+    controls.addEventListener('change', play);
+    document.querySelector('#replay').addEventListener('click', play);
+    function setCloseUp(enabled) {
+      frame.classList.toggle('close-up', enabled);
+      zoom.setAttribute('aria-pressed', String(enabled));
+    }
+    setCloseUp(matchMedia('(max-width: 600px)').matches);
+    zoom.addEventListener('click', () => setCloseUp(!frame.classList.contains('close-up')));
+  </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-window-radius="11">
+  <style>
+    :root {
+      --card-edge: #666b5b;
+      --connection: #a2e8b8;
+      --screen: #172b2b;
+      --titlebar: #d8c6a7;
+      --bar-ink: #37463e;
+      --window-edge: #39453d;
+      --divider: #7a7d66;
+      --type: #e9edda;
+      --body: #c8d9c6;
+      --quiet: #afc6b5;
+      --punctuation: #92afa0;
+      --directory: #f0ba8c;
+      --field: #e8cb97;
+      --login: #a4e7be;
+      --cursor: #b7edc6;
+      --subtitle: #d1d9c7;
+      --separator: #e8ad77;
+    }
+  </style>
+  <defs>
+    <linearGradient id="night-paper" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#2a302b"/><stop offset=".52" stop-color="#192626"/><stop offset="1" stop-color="#112022"/>
+    </linearGradient>
+    <radialGradient id="night-ambient" cx="77%" cy="36%" r="66%">
+      <stop stop-color="#a98561" stop-opacity=".23"/><stop offset="1" stop-color="#aa906a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="night-paper-grain" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".65" fill="#fcf2cc" opacity=".15"/>
+    </pattern>
+    <g id="theme-backdrop">
+      <rect width="100%" height="100%" fill="url(#night-paper)"/>
+      <rect width="100%" height="100%" fill="url(#night-ambient)"/>
+      <rect width="100%" height="100%" fill="url(#night-paper-grain)"/>
+    </g>
+    <g id="theme-first-name">
+      <use href="#profile-given-outline" transform="translate(2 3)" fill="#172925"/>
+      <use href="#profile-given-outline" fill="#f6ead1"/>
+    </g>
+    <g id="theme-last-name">
+      <use href="#profile-family-outline" transform="translate(2 3)" fill="#142723"/>
+      <use href="#profile-family-outline" fill="#eeb98b"/>
+      <rect class="caret" x="458" y="179" width="32" height="9" rx="2" fill="#a4e7be"/>
+    </g>
+    <g id="theme-subtitle-art">
+      <path d="M54 224v38" stroke="#c4916a" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="theme-window-case" stroke-linejoin="round">
+      <rect x="50" y="294" width="698" height="506" rx="21" fill="#0e1e1b" opacity=".75"/>
+      <rect x="51" y="290" width="695" height="507" rx="20" fill="#bcae94" stroke="#172722" stroke-width="3.5"/>
+      <path d="M58 315q0-17 17-18h648q15 1 16 13" stroke="#f7e6c4" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M65 789q4 3 11 3h644q10 0 15-5" stroke="#8a8976" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="theme-window-trim" stroke-linecap="round">
+      <rect x="76" y="312" width="45" height="12" rx="6" fill="#726f5b" stroke="#576050" stroke-width="1.2"/>
+      <circle cx="84" cy="318" r="3.6" fill="#d99572"/>
+      <circle cx="98" cy="318" r="3.6" fill="#e4c18a"/>
+      <circle cx="112" cy="318" r="3.6" fill="#b5dfb0"/>
+      <path d="M683 315h32m-32 5h32" stroke="#8b8a73" stroke-width="2.6"/>
+    </g>
+  </defs>
+</svg>

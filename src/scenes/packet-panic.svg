@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="556" viewBox="0 0 468 556" fill="none">
+  <title>Packet Panic</title>
+  <desc>Two cats nap on a purple server rack. An SSH packet goes BIP! The fluffy black kitten springs up, lands on her front paws and sits back on her haunches. She tips her head and gives you a bewildered look. The orange tabby sleeps with its cheek on a folded foreleg. Its back paw dangles over the rack and its striped tail curls around its hip and hangs beside the paw.</desc>
+  <style>
+    .press-sprawl { animation: press-breathe 3.8s ease-in-out infinite; transform-origin: 153px 191px }
+    @keyframes press-breathe { 50% { transform: scale(1.002,1.023) } }
+    .press-whiskers { animation: press-whiskers .62s ease-in-out calc(var(--connect,4s) + .24s); transform-origin: 16px 13px }
+    @keyframes press-whiskers { 25% { transform: rotate(-13deg) } 58% { transform: rotate(5deg) } }
+    .press-cat { --puzzle-at: calc(var(--connect,4s) + 1.36s); animation: press-jump 1.5s ease-in-out var(--connect,4s) both; transform-origin: 281px 202px }
+    @keyframes press-jump {
+      0%,8%,100% { transform: none } 14% { transform: scale(1.03,.97) }
+      30% { transform: translate(1px,-32px) rotate(-4deg) scale(.96,1.06) }
+      44% { transform: translate(3px,-40px) rotate(-5deg) }
+      64% { transform: translateY(-2px) } 65% { transform: none } 69% { transform: scale(1,.89) } 83% { transform: scale(1,1.015) }
+    }
+    /* Swap the silhouettes on takeoff. The head follows one arc through all three drawings. */
+    .press-resting { visibility: hidden; animation: press-resting 1.5s step-end var(--connect,4s) backwards }
+    @keyframes press-resting { 0% { visibility: visible } 16%,100% { visibility: hidden } }
+    .press-coil { animation: press-coil 1.5s ease-in-out var(--connect,4s) backwards; transform-origin: 285px 194px }
+    @keyframes press-coil { 0% { transform: translateX(16px) } 7% { transform: translateX(13px) scale(1.025,.94) } 16%,100% { transform: scale(.86,1.3) } }
+    .press-nap-breath { animation: press-nap-breath 3.4s ease-in-out infinite; transform-origin: 301px 194px }
+    @keyframes press-nap-breath { 50% { transform: scale(1.008,1.045) } }
+    .press-awake-body { animation: press-extend 1.5s ease-out var(--connect,4s) backwards; transform-origin: 285px 194px }
+    @keyframes press-extend { 0%,16% { transform: translateY(5px) scale(.99,.74) } 29%,100% { transform: none } }
+    .press-raised-tail { animation: press-raise-tail 1.5s ease-out var(--connect,4s) backwards; transform-origin: 321px 126px }
+    @keyframes press-raise-tail { 0%,16% { transform: rotate(50deg) scale(.68,.58) } 38% { transform: rotate(-8deg) } 64%,100% { transform: rotate(20deg) } }
+    .press-sitting { animation: press-touchdown 1.5s step-end var(--connect,4s) backwards }
+    @keyframes press-touchdown { 0% { visibility: hidden } 65%,100% { visibility: visible } }
+    /* The wrists take the landing first. The hip drops around the shoulder while the forepaws stay planted. */
+    .press-haunch { transform-origin: 266px 135px; animation: press-sit 1.5s ease-in-out var(--connect,4s) backwards }
+    @keyframes press-sit { 0%,64% { transform: skewY(-22deg) } 77% { transform: skewY(-12deg) } 95%,100% { transform: none } }
+    .press-tucked { opacity: 0; animation: press-tucked 1.5s step-end var(--connect,4s) }
+    @keyframes press-tucked { 0%,65%,100% { opacity: 0 } 16% { opacity: 1 } }
+    .press-head { animation: press-lift-head 1.5s ease-in-out var(--connect,4s) backwards; transform-origin: 257px 125px }
+    @keyframes press-lift-head {
+      0% { transform: translate(20px,52px) rotate(-12deg) scale(.82,.74) }
+      7% { transform: translate(18px,45px) rotate(-9deg) scale(.86,.80) }
+      16% { transform: translate(3px,26px) rotate(-5deg) scale(.93,.91) }
+      29%,100% { transform: none }
+    }
+    /* The neck turns after touchdown, while the shoulders keep carrying her weight. */
+    .press-head-tilt { transform-origin: 257px 133px; transform: rotate(17deg); animation: press-puzzled .84s ease-in-out var(--puzzle-at) backwards }
+    @keyframes press-puzzled { 0%,14% { transform: rotate(0) } 65% { transform: rotate(21deg) } 100% { transform: rotate(17deg) } }
+    .press-ear-turn { transform-origin: 284px 78px; transform: rotate(20deg); animation: press-ear-turn .58s ease-out var(--puzzle-at) backwards }
+    @keyframes press-ear-turn { from { transform: rotate(-3deg) } 70% { transform: rotate(24deg) } to { transform: rotate(20deg) } }
+    .press-gaze { animation: press-gaze .30s ease-out var(--puzzle-at) backwards }
+    @keyframes press-gaze { from { transform: translate(-3.5px,3px) } to { transform: none } }
+    .press-pupil { animation: press-dilate .38s ease-out var(--puzzle-at) backwards }
+    @keyframes press-dilate { from { transform: scale(.73,.81) } to { transform: none } }
+    .press-lip { animation: press-lip .32s ease-out var(--puzzle-at) backwards }
+    @keyframes press-lip { from { opacity: 0 } to { opacity: 1 } }
+    .press-shadow { animation: press-shadow 1.5s ease-in-out var(--connect,4s); transform-origin: 289px 193px }
+    @keyframes press-shadow { 0%,68%,100% { opacity: .73 } 29%,46% { opacity: .35; transform: scale(.75,.68) } }
+    .press-eyes { animation: press-open .14s ease-out var(--connect,4s) backwards; transform-origin: 261px 105px }
+    @keyframes press-open { from { opacity: 0; transform: scaleY(.02) } 35% { opacity: 1 } }
+    .press-blink { animation: press-blink 5.8s ease-in-out calc(var(--connect,4s) + 1.5s) infinite; transform-origin: 261px 105px }
+    @keyframes press-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.07) } }
+    .press-bip { opacity: 0; animation: press-bip 1.7s ease-out var(--connect,4s); transform-origin: 332px 94px }
+    @keyframes press-bip { 0% { opacity: 0; transform: scale(.35) } 12% { opacity: 1; transform: scale(1.14) } 23%,78% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(.96) } }
+    .press-lines { opacity: 0; animation: press-lines 1.5s ease-out var(--connect,4s) }
+    @keyframes press-lines { 0%,16%,64%,100% { opacity: 0 } 26%,44% { opacity: 1 } }
+    .press-impeller { animation: press-spin 2.6s linear infinite }
+    .press-impeller-slow { animation-duration: 3.4s }
+    @keyframes press-spin { to { transform: rotate(360deg) } }
+    .press-disk { animation: press-disk 3.2s ease-in-out infinite }
+    @keyframes press-disk { 0%,33%,60%,100% { opacity: 1 } 45% { opacity: .38 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } .motion { display: none } }
+  </style>
+  <defs>
+    <pattern id="press-dots" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="2" cy="2" r="1.6" fill="#28203b"/>
+    </pattern>
+    <pattern id="press-sky-dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <circle cx="4" cy="4" r="2" fill="#8171ac"/>
+    </pattern>
+    <g id="press-box" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 1l62-47h296l-64 47Z" fill="#c8bcec" stroke="#292039" stroke-width="4.5"/>
+      <path d="M294 0l64-46v67l-64 48Z" fill="#70618d" stroke="#292039" stroke-width="4.5"/>
+      <path d="M334-15l21-16v51l-55 40V49Z" fill="url(#press-dots)" opacity=".82"/>
+      <path d="M309 1l32-24m-32 33 32-24m-32 33 32-24" stroke="#31243e" stroke-width="3"/>
+      <path d="M0 0h294v69H0Z" fill="#ac9bcf" stroke="#292039" stroke-width="4.5"/>
+      <path d="M4 5h285" stroke="#f6dfc9" stroke-width="2"/>
+      <path d="M1 62h293v7H1Z" fill="#7d6f9f"/>
+      <path d="M2 68h290" stroke="#382b49" stroke-width="2"/>
+      <path d="M4 52l5-5m-3 10 7-7m266-36 5-4" stroke="#564969" stroke-width="1.5"/>
+    </g>
+    <path id="press-blade" d="M-3-4q-11-4-10-13 8-5 14 10Z"/>
+    <g id="press-fan-rim">
+      <circle r="24" fill="#72618b" stroke="#2b233b" stroke-width="3.5"/>
+      <circle r="20" fill="#333044" stroke="#e3cbd1" stroke-width="2.5"/>
+    </g>
+    <g id="press-fan-rotor" fill="#b3adc6">
+      <use href="#press-blade"/><use href="#press-blade" transform="rotate(90)"/><use href="#press-blade" transform="rotate(180)"/><use href="#press-blade" transform="rotate(270)"/>
+    </g>
+    <g id="press-cartridge" stroke="#30273e" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 4l4-4h25l3 4v35H0Z" fill="#dfc7b3" stroke-width="2.8"/>
+      <path d="M6 9h20M6 14h20" stroke-width="2.4"/>
+      <path d="M6 23h20v8H6Z" fill="#786984" stroke-width="2"/>
+      <path d="M11 27h10" stroke="#f0dbbf" stroke-width="1.5"/>
+    </g>
+    <g id="press-bolt"><circle r="3.3" fill="#dfcbd3" stroke="#382d47" stroke-width="1.5"/><path d="M-1.3 1.3l2.6-2.6" stroke="#382d47" stroke-width="1.3"/></g>
+    <g id="press-star"><path d="M0-8l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#e8c389"/></g>
+    <!-- The tail continues the back. Below its root the thigh folds forward, the hock projects back, and the long hind foot drops over the lip. -->
+    <path id="press-tabby-coat" d="M72 164
+      C80 154 90 144 101 141 C115 136 123 141 134 141
+      C148 141 153 131 169 131 C183 130 194 137 201 146
+      C209 156 210 166 205 173 C202 178 197 181 192 184
+      C189 187 194 190 201 194 C212 199 217 205 216 215
+      C215 224 211 234 214 240 C216 245 220 246 224 243
+      C227 240 229 241 227 245 C224 251 218 253 212 249
+      C205 244 205 234 207 224 C209 216 207 211 200 207
+      C193 203 185 201 181 195 Q178 191 177 187
+      C179 192 184 196 183 201
+      C182 208 176 215 172 222 Q168 229 167 233
+      C170 237 167 243 162 245 Q159 248 155 246 Q152 248 149 245
+      C145 245 143 241 146 237 C149 232 154 230 157 222 L162 208
+      C164 203 162 201 158 199 C153 196 148 194 144 190
+      C131 192 120 189 109 186 C95 189 81 186 75 180
+      C70 175 68 169 72 164Z"/>
+    <clipPath id="press-tabby-markings"><use href="#press-tabby-coat"/></clipPath>
+    <path id="press-resting-body" d="M242 173q7-18 32-18c17 0 29-17 48-16l-3-3q12 0 21 5l-1-3q14 4 20 16 6 8 6 18c2 17-12 23-32 25-29 3-59-2-81-3-14-1-16-10-10-21Z"/>
+    <path id="press-curled-tail" d="M350 157c12-1 21 8 21 19l2-3c1 12-7 21-19 25l4 1c-13 7-30 7-46 3l3 3c-13-1-22-7-29-12-4-4-9-5-13-6q4-3 10-2l-4-3c15-3 26 5 39 6 17 2 30-4 30-11q1-4-5-6"/>
+    <path id="press-seated-body" d="M246 128
+      C257 118 273 117 284 128 Q291 137 300 140 L297 141
+      Q307 145 313 155 L309 153 Q320 163 323 174
+      C327 184 334 189 344 188 C356 187 366 174 377 176
+      L374 178 Q382 177 386 182 C379 182 376 187 372 191
+      Q366 198 359 199 L363 200 Q351 207 339 205 L342 208 Q333 208 325 201
+      C319 204 310 205 301 205 L286 205 C280 205 278 202 280 199
+      C283 195 288 194 294 194 C285 193 278 190 272 185
+      C260 176 251 158 246 146Z"/>
+    <!-- The open ends sit inside the shoulder. The rest of this line describes both weight-bearing forelegs. -->
+    <path id="press-seated-chest" d="M245 125
+      C238 132 236 144 237 155 L239 190 C239 194 238 195 236.5 197
+      C233.5 200.5 235.5 203.5 240 204 Q245 205 248.5 203.5
+      C252 202 252 199.5 250.5 197 Q249 194.5 249.5 190 L251 162
+      Q254 165 259 163 L259 192 Q259 196 257 198
+      C253.5 202.5 256 206.5 261.5 207 Q266 208 270 206.5
+      C274 205 274 201.5 272 199 Q270.5 197 271 193 L273 169 Q274 161 278 156"/>
+    <path id="press-back-glint" d="M293 110q22 0 31 23-11-15-31-19Z" fill="#615462"/>
+    <path id="press-air-hindleg" d="M310 132q13-3 22 7l9 3 7-4q5-3 8 1 3 4-1 8l-8 7q-3 3-8 1l-23-7Z"/>
+    <path id="press-airborne-body" d="M246 128c8-16 22-25 41-26 23-2 37 10 42 25 3 10 1 18-4 24l17 10q5 2 9 1 6-1 7 4 1 6-6 9-6 3-12 0l-23-10q-11 4-19-2-8 6-20 3l-4 13q-2 7-9 7l-10-1q-6-1-5-6 1-4 7-5l4-1 1-15q-4-1-8-5-6 8-15 12-4 2-9-1l-7-5q-6-4-2-8 3-3 7 0l5 2 10-13Z"/>
+    <!-- The separate ear overlaps the open crown between the forehead and right temple. -->
+    <path id="press-black-head" d="M270 69q-6-3-12-3l2-4q-6 1-9 5l-1-3-5 5-19-17q-4-4-5 1-1 18 4 32-6 8-6 15-1 5-9 9 3 3 8 3-1 4-6 7 6 2 11 0-1 5-3 8l8-2c4 7 10 11 18 13l-2 2q9 3 18 0 15-3 24-12l4 3 2-7q7 2 12 0-4-3-5-7 6 1 11-2-6-3-8-9 1-13-8-23"/>
+    <path id="press-listening-ear" d="M266 80c6-14 14-27 23-35q4-4 6 2 5 19 0 38l-7 9Z"/>
+    <path id="press-upright-tail" d="M317 121c15-3 25 13 34 4 8-9-3-23 3-37 5-13 20-19 32-10l-8 1 5 4c-10-1-15 7-13 17 2 11 7 20 1 34l-1-6q-6 14-18 17l3-5c-12 7-25 0-34-4"/>
+    <g id="press-ruff">
+      <path d="M242 127q-2 9-12 15 3 2 8 1l-4 7q5 0 9-3-1 6 3 12l4-5q1 5 6 10 5-4 7-11l3 5q6-4 8-12l3 3q5-5 6-15l-7-5Z" fill="#49404e" stroke="#302936" stroke-width="2"/>
+      <path d="M243 141q1 5 4 7m7 1 2 5 3-6m7-4q4-2 6-6" stroke="#746575" stroke-width="1.7"/>
+    </g>
+    <g id="press-pupil-ink">
+      <ellipse rx="7.8" ry="9.1" fill="#28232c"/>
+      <circle cx="-2.7" cy="-3.8" r="2.4" fill="#fff3d7"/><circle cx="2.4" cy="3.8" r="1.1" fill="#d7af94"/>
+    </g>
+  </defs>
+
+  <!-- One field of printed dots sits behind the silhouette, a second below its feet. -->
+  <path d="M27 265Q-2 151 79 62q89-84 220-44 118 36 142 147 10 51-9 93l-47-51-52 46-98-70-111 70-54-24Z" fill="#c8b6cc" opacity=".82"/>
+  <path d="M22 220Q2 100 99 48q50-30 114-25l-7 14Q82 44 55 161l-13 75Z" fill="url(#press-sky-dots)" opacity=".61"/>
+  <path d="M328 62q75 24 103 95l-4 43-28-5q-8-91-71-133Z" fill="url(#press-sky-dots)" opacity=".45"/>
+  <use href="#press-star" x="51" y="120"/><use href="#press-star" transform="translate(197 62) scale(.65)"/>
+  <use href="#press-star" transform="translate(412 267) scale(.8)"/>
+  <path d="M32 459l99-59 315 18-101 90Z" fill="#554058" opacity=".45"/>
+  <path d="M32 459l99-59 315 18-101 90Z" fill="url(#press-sky-dots)" opacity=".48"/>
+  <path d="M55 452l75-48 274 24-67 59Z" fill="#201b31"/>
+  <path d="M79 459l12 2m10 1 29 3m207 27 22-12" stroke="#9d7a93" stroke-width="2" stroke-linecap="round"/>
+
+  <g stroke="#2b243b" stroke-width="4.2" stroke-linejoin="round">
+    <path d="M60 421l24 4v22l-8 7-16-3Zm244 29 29 4-3 20-10 6-17-4Zm71-30 20-12-1 22-14 13-9-4Z" fill="#736983"/>
+    <path d="M61 446l16 3m227 22 16 3" stroke="#e2c4ae" stroke-width="2.5"/>
+  </g>
+
+  <!-- Each chassis uses the same sheared front plane for its controls and edge ink. -->
+  <g transform="matrix(1 .12 0 1 48 353)">
+    <use href="#press-box"/>
+    <path d="M17 15h65l-2 36H15Z" fill="#514661" stroke="#31263e" stroke-width="3"/>
+    <g stroke="#dfc7cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <!-- MON -->
+      <path d="M23 39V26l5 7 5-7v13m6-10q0-3 4-3h2q4 0 4 3v7q0 3-4 3h-2q-4 0-4-3Zm16 10V26l9 13V26"/>
+    </g>
+    <path d="M100 15h120v38H98Z" fill="#3b394b" stroke="#292039" stroke-width="3.5"/>
+    <path d="M106 22h104m-104 8h104m-104 8h104m-104 8h104" stroke="#65616c" stroke-width="1"/>
+    <path d="M106 39h16l6-4 8 3 8-15 8 25 8-13 8 3 8-6 9 5h25" stroke="#95dfc6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="motion" data-activity="monitor" d="M107 39h15l6-4 8 3 8-15 8 25 8-13 8 3 8-6 9 5h25" stroke="#f1ffcd" stroke-width="4.5" opacity="0"/>
+    <path d="M235 18h28m-28 7h28m-28 7h28m-28 7h28m-28 7h28" stroke="#594a67" stroke-width="3" stroke-linecap="round"/>
+    <use href="#press-bolt" x="282" y="53"/>
+  </g>
+  <g transform="matrix(1 .12 0 1 42 273)">
+    <use href="#press-box"/>
+    <path d="M15 16h70v35H15Z" fill="#62526f" stroke="#30253d" stroke-width="3"/>
+    <g stroke="#f4dec4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <!-- K3S -->
+      <path d="M25 40V26m9 0-9 8m3-3 7 9m7-13q2-2 5-1 6 1 1 7 6 0 4 5-2 4-10 1m28-12q-9-4-10 2-1 3 5 4 7 2 3 6-3 3-9 0"/>
+    </g>
+    <use href="#press-cartridge" x="104" y="13"/><use href="#press-cartridge" x="141" y="13"/><use href="#press-cartridge" x="178" y="13"/><use href="#press-cartridge" x="215" y="13"/>
+    <circle cx="267" cy="25" r="6" fill="#a5dfb5" stroke="#403247" stroke-width="2.5"/>
+    <circle class="press-disk" cx="267" cy="42" r="4.5" fill="#f6bd76" stroke="#403247" stroke-width="2"/>
+    <g class="motion" data-activity="k3s" opacity="0" fill="#e1ffb7">
+      <circle cx="267" cy="25" r="5"/><path d="M113 39h13m24 0h13m24 0h13m24 0h13" stroke="#e1ffb7" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g transform="matrix(1 .12 0 1 47 192)">
+    <use href="#press-box"/>
+    <path d="M6-2l57-39 277-1" stroke="#ffdfc4" stroke-width="2.5"/>
+    <path d="M254-38h59m-65 5h59m-66 5h59" stroke="#7c6b94" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16 13h75l-3 42H13Z" fill="#eec66f" stroke="#32263d" stroke-width="3.5"/>
+    <path d="M19 17h62" stroke="#fff0b6" stroke-width="2"/>
+    <g stroke="#473345" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+      <!-- GPU -->
+      <path d="M38 26q-4-3-9-1-5 2-5 9 0 8 6 9 5 1 9-3v-6h-6m15 9V24h6q7 0 7 6t-7 6h-6m20-12v12q0 7 6 7t6-7V24"/>
+    </g>
+    <g transform="translate(136 34)">
+      <use href="#press-fan-rim"/><g class="press-impeller"><use href="#press-fan-rotor"/></g>
+      <circle r="4.8" fill="#efb77a" stroke="#2b243b" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(198 34)">
+      <use href="#press-fan-rim"/><g class="press-impeller press-impeller-slow"><use href="#press-fan-rotor"/></g>
+      <circle r="4.8" fill="#efb77a" stroke="#2b243b" stroke-width="1.8"/>
+    </g>
+    <path d="M241 18h26m-26 7h26m-26 7h26" stroke="#594a67" stroke-width="3" stroke-linecap="round"/>
+    <rect x="241" y="41" width="24" height="7" rx="3" fill="#edb56f" stroke="#49364c" stroke-width="2"/>
+    <rect class="motion" data-activity="gpu" x="242" y="42" width="22" height="5" rx="2" fill="#fff0a5" opacity="0"/>
+  </g>
+  <path d="M38 291l13-2 9 6v10l-12 5-11-5Z" fill="#837891" stroke="#2b243b" stroke-width="3" stroke-linejoin="round"/>
+  <circle data-socket="" cx="44" cy="300" r="5.7" fill="#302c41" stroke="#c3e4bc" stroke-width="2"/>
+
+  <path d="M49 186q35-16 81-7 32-7 61-2 10 5 9 16 2 5 12 11-11-1-23-9-10-6-19-4-35 9-67 8-35 0-54-7Z" fill="#57425e" opacity=".59"/>
+  <g class="press-sprawl" stroke="#33283b" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#press-tabby-coat" fill="#f0a062" stroke="#f2d4b3" stroke-width="6.5"/>
+    <g clip-path="url(#press-tabby-markings)" stroke="none">
+      <path d="M81 175q21-9 38 1 10 6 24 7l8 12-70-6Z" fill="#f8c694"/>
+      <path d="M112 158q11 7 20 3-7 9-18 5Zm5-7q8 3 14 2-5 5-11 4Z" fill="#cc8354"/>
+      <path d="M98 137q10 4 11 14 5-7-1-14Zm16 0q9 4 11 12 3-6-2-11Zm25 0q9 3 10 12 5-6 1-13Zm16-8q12 5 11 17 8-8 2-18Zm19 0q10 6 10 16 5-7 2-13Z" fill="#a45d43"/>
+      <path d="M195 146c5 13 1 19-9 26-8 5-13 10-9 17l3 9 30 53h24l2-95Z" fill="#e39457"/>
+      <path d="M196 152q6 4 12 4l2 4q-9 0-14-5Zm-9 18q7 2 13 8l-4 3q-4-7-12-9Zm-4 23q6-6 11-5l5 3q-7 1-12 6Zm21 12q5-3 10-3l3 5q-7-2-12 1Z" fill="#a96346"/>
+      <path d="M202 231q7 4 14 0c-1 12 7 17 14 8l3 17h-31Z" fill="#bc744c"/>
+      <path d="M178 174q-2 8-12 13l7-1 5 4Z" fill="#d88b56"/>
+      <path d="M175 199q4 2 8 0l-1 5q-6 0-9-3Z" fill="#c67a50"/>
+      <path d="M143 232q8 2 14-6 3 3 7 2l8-5v27h-30Z" fill="#f8c797"/>
+    </g>
+    <use href="#press-tabby-coat" fill="none" stroke-width="3.5"/>
+    <path d="M144 190q-5-5-7-10m0-7c1-9 9-16 19-19" stroke="#ac6b49" stroke-width="2.35"/>
+    <path d="M177 187c-2-7 3-11 10-16 7-5 11-12 9-19" stroke="#935a40" stroke-width="2.5"/>
+    <g transform="translate(156.5 237) rotate(24)" stroke="none" fill="#c88979">
+      <path d="M-4-4q0-4 3-4 2-2 4 1 2 1 1 4-2 3-5 1-3 1-3-2Z"/>
+      <ellipse cx="-4" cy="4" rx="1.6" ry="2"/><ellipse cx=".4" cy="5" rx="1.7" ry="2.2"/><ellipse cx="4.4" cy="3.5" rx="1.5" ry="1.9"/>
+    </g>
+    <!-- Only the toes of the far forepaw show beyond the cheek. -->
+    <path d="M83 172q-8 6-20 5-10-1-14 4c-4 6 2 10 10 10 10 0 20-2 27-7Z" fill="#db8d57" stroke-width="2.9"/>
+    <path d="M53 189q-1-3 2-6m3 7q-1-3 2-6" stroke="#995e4a" stroke-width="1.6"/>
+    <!-- The elbow turns back from the shoulder. The forearm folds forward to the paw under the muzzle. -->
+    <path id="press-folded-foreleg" d="M111 156c10 0 17 6 19 15 3 11-1 18-11 22-9 4-18 3-27 3l-13 1c-8 1-14-1-16-5-2-5 1-10 7-12 5-2 9-1 14 0 9 1 16-3 20-8" fill="#f0a062" stroke="none"/>
+    <path d="M64 186q2-6 9-6 6-1 10 1l8-1c-3 5 1 8 6 10-6 4-15 6-21 6-8 0-15-3-12-10Z" fill="#f7c28b" stroke="none"/>
+    <path d="M130 172c2 10-2 17-11 21-9 4-18 3-27 3l-13 1c-8 1-14-1-16-5-2-5 1-10 7-12 5-2 9-1 14 0 9 1 16-3 20-8" stroke-width="2.85"/>
+    <path d="M115 160q8 1 12 8-5-4-12-4Z" fill="#d18655" stroke="none"/>
+    <path d="M66 193q-1-5 3-8m3 10q-1-5 3-8" stroke="#a56a4f" stroke-width="1.75"/>
+    <g transform="translate(78 158) rotate(-13)">
+      <path d="M-30-7c-4-6-6-15-6-22q0-5 5-3 10 4 17 12 12-4 23 1 9-4 18-10 4-2 4 3l-3 20q7 9 4 18c-4 10-15 15-31 15-14 0-25-3-31-10-6-6-7-15 0-24Z" fill="#f2a362" stroke-width="3.5"/>
+      <path d="M-32-26q2 9 5 15l10-5q-7-7-15-10Zm58 3-12 9 10 2Z" fill="#ce8a7b" stroke="none"/>
+      <path d="M-12-19q5 3 8 10l2-9 5 8 2-9q-8-3-17 0Zm-21 17q6-1 10 1-5 3-11 3Zm60 1q-7 1-11 6 8-2 12-1Z" fill="#a96145" stroke="none"/>
+      <path d="M-31 9q4-5 12-4 6-2 10 1 6-3 12 0 7 2 6 8-2 6-12 8-14 4-23-1-6-4-5-12Z" fill="#fbd3a5" stroke="none"/>
+      <path d="M-25-2q5 7 13 3m14 0q7 6 15-1" stroke-width="2.9"/>
+      <path d="M-15 8q4-2 8 0l-2.5 4q-1.5 2-3 0Z" fill="#c77e72" stroke-width="1.4"/>
+      <path d="M-11 12q0 5-6 5m6-5q2 5 6 3" stroke="#764b42" stroke-width="1.6"/>
+      <g fill="#ba805d" stroke="none"><circle cx="-20" cy="10" r="1"/><circle cx="-22" cy="13" r=".9"/><circle cx="1" cy="11" r="1"/><circle cx="4" cy="13" r=".9"/></g>
+      <path d="M-25 11q-9-4-17-3m18 7q-9-1-14 2" stroke="#795748" stroke-width="1.55"/>
+      <path class="press-whiskers" d="M16 12q11-3 19-2m-18 6q9 0 14 3" stroke="#795748" stroke-width="1.55"/>
+    </g>
+  </g>
+
+  <g transform="translate(15 0)">
+    <path class="press-shadow" d="M225 191q19-11 55-11 57-2 96 11-5 11-46 17-56 4-103-7Z" fill="#57425e" opacity=".73"/>
+    <g class="press-cat" stroke-linejoin="round" stroke-linecap="round">
+      <g class="press-resting">
+        <g class="press-coil">
+          <g class="press-nap-breath">
+            <use href="#press-resting-body" fill="#302d39" stroke="#ecd0bd" stroke-width="6"/>
+            <use href="#press-resting-body" fill="#302d39" stroke="#25212e" stroke-width="3"/>
+            <path d="M302 150q13-10 24-7l-3 2q11-1 21 4-21-5-42 1Z" fill="#67586c"/>
+            <path d="M316 177q7-12 19-10" stroke="#6f6276" stroke-width="2.4"/>
+          </g>
+          <use href="#press-curled-tail" fill="#393142" stroke="#ecd0bd" stroke-width="5.5"/>
+          <use href="#press-curled-tail" fill="#393142" stroke="#282238" stroke-width="3"/>
+          <path d="M359 177q-2 9-11 13l1-3q-7 6-17 7" stroke="#7b687e" stroke-width="2"/>
+          <path d="M252 182q12-4 21 3 5 6-3 10-13 3-25 0-8-3-4-8 3-4 11-5Z" fill="#494050" stroke="#292332" stroke-width="2.8"/>
+          <path d="M246 192q0-3 3-5m4 7q0-4 3-6" stroke="#a18b9f" stroke-width="1.6"/>
+        </g>
+      </g>
+      <g class="press-awake-body">
+        <g class="press-sitting">
+          <use href="#press-seated-chest" fill="#302d39" stroke="#ecd0bd" stroke-width="5.5"/>
+          <g class="press-haunch">
+            <use href="#press-seated-body" fill="#342e3c" stroke="#ecd0bd" stroke-width="5.5"/>
+            <use href="#press-seated-body" fill="#342e3c" stroke="#25212e" stroke-width="3"/>
+            <path d="M287 137q15 10 23 24-10-12-23-19Z" fill="#635765"/>
+            <path d="M312 166c-8-8-19-7-26 0-8 9-6 21 3 27" stroke="#78687b" stroke-width="2.6"/>
+            <path d="M296 194q-8-2-13 2m4 7q0-3 2-4m5 4q0-2 2-4" stroke="#ad96a8" stroke-width="1.65"/>
+            <path d="M337 198q9 1 17-3l-1 2q5-1 10-5" stroke="#776579" stroke-width="2"/>
+          </g>
+          <use href="#press-seated-chest" fill="#302d39" stroke="#25212e" stroke-width="3"/>
+          <use href="#press-ruff"/>
+          <path d="M239 202q0-3 1.5-5m4 6q0-3 1.5-5m13 7q0-3 1.5-5m4.5 6q0-3 1.5-5" stroke="#b49caf" stroke-width="1.6"/>
+        </g>
+        <g class="press-tucked">
+          <g class="press-raised-tail">
+            <use href="#press-upright-tail" fill="#393142" stroke="#e9d0c0" stroke-width="5.5"/>
+            <use href="#press-upright-tail" fill="#393142" stroke="#282232" stroke-width="3"/>
+            <path d="M347 135q10-1 13-11l-3 3q4-7 2-15" stroke="#796a7e" stroke-width="2"/>
+          </g>
+          <use href="#press-air-hindleg" fill="#292630" stroke="#d6bfaf" stroke-width="5"/>
+          <use href="#press-air-hindleg" fill="#292630" stroke="#25212e" stroke-width="2.5"/>
+          <use href="#press-airborne-body" fill="#302d39" stroke="#ecd0bd" stroke-width="6"/>
+          <use href="#press-airborne-body" fill="#302d39" stroke="#25212e" stroke-width="3"/>
+          <use href="#press-back-glint"/>
+          <use href="#press-ruff" transform="translate(10 17) scale(.96 .87)"/>
+          <path d="M227 156l4 2m23 23 5 1m88-12 4-2" stroke="#c49ba4" stroke-width="2"/>
+        </g>
+      </g>
+      <g class="press-head">
+        <g class="press-head-tilt">
+          <g class="press-ear-turn">
+            <use href="#press-listening-ear" fill="#332e3b" stroke="#f0d6c0" stroke-width="6"/>
+            <use href="#press-listening-ear" fill="#332e3b" stroke="#282331" stroke-width="3"/>
+            <path d="M275 74q6-12 15-20 3 12 1 25Z" fill="#b38a96"/>
+            <path d="M283 67l6-9-1 11Z" fill="#d0a2a7"/>
+          </g>
+          <use href="#press-black-head" fill="#332e3b" stroke="#f0d6c0" stroke-width="6"/>
+          <use href="#press-black-head" fill="#332e3b" stroke="#282331" stroke-width="3"/>
+          <path d="M226 59q-1 11 4 22l10-8Z" fill="#b38a96"/>
+          <path d="M228 65l1 10 4-4Z" fill="#d0a2a7"/>
+          <path d="M226 86q4-7 13-7m24 3q10-3 17 2" stroke="#857487" stroke-width="2.7"/>
+          <path d="M227 101q9 6 19 0m12 1q10 6 22 0" stroke="#c2adb8" stroke-width="2.8"/>
+          <g class="press-eyes"><g class="press-blink">
+            <g stroke="#262031" stroke-width="2.7">
+              <ellipse cx="237" cy="99" rx="12" ry="13.3" fill="#f2c376" transform="rotate(-6 237 99)"/>
+              <ellipse cx="270" cy="100" rx="13.1" ry="14.2" fill="#f6cd85" transform="rotate(6 270 100)"/>
+            </g>
+            <g class="press-gaze">
+              <g transform="translate(237 99)"><g class="press-pupil"><use href="#press-pupil-ink"/></g></g>
+              <g transform="translate(270 100)"><g class="press-pupil"><use href="#press-pupil-ink"/></g></g>
+            </g>
+          </g></g>
+          <path d="M237 117q2-7 11-6l7 3q6-5 14-3 7 2 6 8-1 7-11 8-5 6-12 4-5-1-8-6-8 0-7-8Z" fill="#514653"/>
+          <path d="M249 115q4-3 11-1l-4 5q-1 1-2 0Z" fill="#e3a09d" stroke="#2a2330" stroke-width="1.4"/>
+          <path d="M255 119v2q-2 4-6 3m6-3q2 3 6 1" stroke="#b19aa7" stroke-width="1.6"/>
+          <ellipse class="press-tucked" cx="255" cy="125.5" rx="3.6" ry="4.7" fill="#231e29" stroke="#b59ba8" stroke-width="1.3"/>
+          <g class="press-lip">
+            <path d="M247 123q5-1 8-3l8 1 1 7q-8 6-17 1Z" fill="#514653"/>
+            <path d="M255 119v2.5m-6 5q3-3 6-5 2 1.5 6.5 1.5" stroke="#c2a8b3" stroke-width="1.65"/>
+            <path d="M251.5 125q2-2.5 4-3 2 1.5 4 1.5-2 3.5-5 3.5Z" fill="#251f2b"/>
+          </g>
+          <path d="M239 117l-20-4m20 8-19 3m52-8 23-6m-22 12 24-1" stroke="#ccbac6" stroke-width="1.65"/>
+        </g>
+      </g>
+    </g>
+    <g class="press-lines motion" stroke="#f4cf92" stroke-width="3.5" stroke-linecap="round">
+      <path d="M238 174l-2 13m8-9-2 11m80-12 3 12m5-19 4 13"/>
+    </g>
+  </g>
+  <g transform="translate(-239 2)">
+    <g class="press-bip motion" stroke="#30263f" stroke-linejoin="round">
+      <path d="M317 60l15-8-4-13 17 3 6-16 12 10 12-14 5 14 19-5-1 13 15 3-10 10 10 7-16 5 1 12-18-2-7 12-12-8-33 15 10-20-18 1 5-11Z" fill="#df8a78" stroke-width="3" transform="translate(3 4)"/>
+      <path d="M317 60l15-8-4-13 17 3 6-16 12 10 12-14 5 14 19-5-1 13 15 3-10 10 10 7-16 5 1 12-18-2-7 12-12-8-33 15 10-20-18 1 5-11Z" fill="#ffdc83" stroke-width="3.5"/>
+      <g transform="translate(340 51) rotate(-8)" stroke-width="3.7" stroke-linecap="round">
+        <path d="M0 18V0h6q8 0 6 5-1 4-9 4 12-1 10 5-1 5-13 4Zm18-18h6m-3 0v18m-3 0h6m6 0V0h6q9 0 7 6-1 5-13 5m20-12-2 12"/><circle cx="47" cy="17" r="2" fill="#30263f" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,50 +1,7 @@
-```console
-             ``
-          ```
-       `   ``                         `
-       ``     `      `        ``
-        `   _ `      ``     `
-       ``  |_|    `  ``    `  ```
-          -___-`    ``        ``
-     ``   /     )       ``           `
-   `    /| (Ø) (Ø)_()      ``      ``
-  ____/|     ^,___)        ``       ``
- /|    | |       /      Uɔ  ````   ```        D M Y T R O   A N T O N E N K O 
- ||    |_|      /      ========``  ```        
- ||     || |    |        ||      ``           Full-Stack Engineering · AI Infrastructure Enthusiast
- ||     || |    |        ||       `           Distributed Systems · Performance
- ||     \\_\    |\       ||  ```   `
- ==========||====||      ||   ``      `
-   || ||   \ɔ || \ɔ      ||     ``  ``
-   || ||      ||         ||    `   ``
+<img src="assets/hero-packet-panic-belly-up-classic.svg" width="100%" alt="Dmytro Antonenko. Full-Stack Engineering, AI Infrastructure Enthusiast, Distributed Systems, Performance. A terminal types ssh dima@homelab and connects to a homelab rack, where an orange cat sleeps and a black cat wakes up. Welcome to homelab. Everything is fine. whoami: Dmytro (Dima) Antonenko, 20 years building software at scale. cat now.txt: day job, HBO Max media engine at Skydance. Homelab, a k3s cluster with GPU nodes serving local LLMs. Learning, AI infrastructure, LLM inference and fine-tuning. Offline, dirt bikes and camping with my kids. cat rack.txt: k3s for self-hosted services. LLMs on Ollama and vLLM. Data on PostgreSQL, QuestDB, Redis, Kafka and MySQL. Observability with Prometheus, Grafana, Loki and cAdvisor. Ops with Docker, Portainer and Consul. cat stack.txt: JavaScript, TypeScript, Go, C# and .NET, Node.js, React, Docker, Kubernetes, Linux, PostgreSQL, Redis, Kafka, QuestDB.">
 
-----------------------------------------
-This is fine.
-```
-```console
-dima@homelab:~$ whoami
-Dmytro (Dima) Antonenko
-Senior Staff Software Engineer · 20 years building software at scale
- 
-dima@homelab:~$ cat rack.txt
-          /\_/\   Z
-         ( -.- )z
-          > ^ <          
-  .______/     \_______________________.
-  | [==] [==] [==]   :::::::::   o  o  |   inference    vLLM · Ollama
-  |------------------------------------|
-  | [==] [==] [==]   :::::::::   o  o  |   k3s          self-hosted services
-  |------------------------------------|
-  | [==] [==] [==]   :::::::::   o  o  |   monitoring   Prometheus · Grafana · Loki
-  '------------------------------------'
- 
-dima@homelab:~$ cat now.txt
-day job   → HBO Max media engine at Skydance
-homelab   → k3s cluster with GPU nodes serving local LLMs
-learning  → AI infrastructure, LLM inference, fine-tuning
-offline   → dirt bikes and camping with my kids
- 
-dima@homelab:~$ cat stack.txt
-JavaScript · TypeScript · Go · C# / .NET · Node.js · React
-Docker · Kubernetes · Linux · PostgreSQL · Redis · Kafka · QuestDB 
-```
+### Personal projects
+
+<p>
+  <a href="https://github.com/TraderFarm"><img src="assets/project-trader-farm.svg" width="400" alt="Trader Farm. A screener that shows its work: a real-time stock screener for active traders, with charts, a watchlist and chat beside it. Built with Go, TypeScript, Next.js, Kubernetes, QuestDB, PostgreSQL, Redis and Kafka."></a>
+</p>

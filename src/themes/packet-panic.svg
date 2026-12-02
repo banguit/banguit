@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-window-radius="3">
+  <style>
+    :root {
+      --card-edge: #504052;
+      --connection: #437c71;
+      --screen: #30283b;
+      --titlebar: #c4afd5;
+      --bar-ink: #35283d;
+      --window-edge: #36293f;
+      --divider: #665273;
+      --type: #fff0d7;
+      --body: #e0d4d9;
+      --quiet: #d1c1d3;
+      --punctuation: #c3afc6;
+      --directory: #eeb1a1;
+      --field: #f4ce85;
+      --login: #acddc7;
+      --cursor: #ffd37c;
+      --subtitle: #33283a;
+      --separator: #9b4f50;
+    }
+  </style>
+  <defs>
+    <pattern id="press-stock" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#674d60" opacity=".23"/>
+      <circle cx="6" cy="6" r=".55" fill="#674d60" opacity=".13"/>
+    </pattern>
+    <pattern id="press-margin-dots" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(17)">
+      <circle cx="2" cy="2" r="1.5" fill="#825f82"/>
+    </pattern>
+    <g id="theme-backdrop">
+      <rect width="100%" height="100%" fill="#efe2ca"/>
+      <rect width="100%" height="100%" fill="url(#press-stock)"/>
+      <path d="M0 0h187L0 82Zm1280 0v109l-121-109ZM1280 830h-209l209-86Z" fill="url(#press-margin-dots)" opacity=".3"/>
+    </g>
+
+    <!-- Hand-lettered capitals share a baseline, with the small variations of cut type. -->
+    <path id="press-D" fill-rule="evenodd" d="M2 1L17 0Q36-1 36 21q1 23-18 25L1 47ZM13 11l-1 25h5q9-2 8-15 0-11-9-10Z"/>
+    <path id="press-M" d="M1 47 2 1l11-1 10 22L34 0l10 1-1 46-11-1 1-24-10 18-10-18v25Z"/>
+    <path id="press-Y" d="M0 1l13-1 8 16L30 0l13 1-17 27-1 19-12-1 1-19Z"/>
+    <path id="press-T" d="M0 1 37 0l-1 11-12 1-1 35-12-1 1-35-12 1Z"/>
+    <path id="press-R" fill-rule="evenodd" d="M2 1l17-1q16 0 16 14 0 10-9 14l11 18-14 1-9-17h-2l-1 17-11-1Zm11 9-1 11h6q6-1 6-7 0-4-6-4Z"/>
+    <path id="press-O" fill-rule="evenodd" d="M19 0q19-1 19 21 0 23-17 26Q0 51 0 27 0 3 19 0Zm0 11q-7 1-7 15-1 12 7 11 7-1 7-15 0-12-7-11Z"/>
+    <path id="press-A" fill-rule="evenodd" d="M0 47 14 1l15-1 10 46-12 1-2-9-11 1-2 8Zm17-18 7-1-2-15Z"/>
+    <path id="press-N" d="M1 47 2 1l11-1 14 25L27 1l12-1-1 47-11-1-14-24-1 25Z"/>
+    <path id="press-E" d="M2 1 33 0l-1 11-19 1-1 6 16-1-1 11-15 1-1 7 21-1-1 11-31 1Z"/>
+    <path id="press-K" d="M2 1 14 0l-1 18L27 1l15-1-18 23 15 23-14 1-10-16-3 3v12L0 47Z"/>
+    <g id="press-given-type" transform="matrix(1.39 -.035 -.19 1.25 78 61)">
+      <use href="#press-D"/><use href="#press-M" x="41"/><use href="#press-Y" x="89"/>
+      <use href="#press-T" x="135"/><use href="#press-R" x="177"/><use href="#press-O" x="219"/>
+    </g>
+    <g id="press-family-type" transform="matrix(1.36 -.024 -.19 1.24 79 134)">
+      <use href="#press-A"/><use href="#press-N" x="44"/><use href="#press-T" x="88"/><use href="#press-O" x="130"/>
+      <use href="#press-N" x="173"/><use href="#press-E" x="217"/><use href="#press-N" x="254"/>
+      <use href="#press-K" x="298"/><use href="#press-O" x="343"/>
+    </g>
+    <g id="theme-first-name" stroke-linejoin="round" paint-order="stroke fill">
+      <use href="#press-given-type" transform="translate(5 5)" fill="#d48372" stroke="#d48372" stroke-width="2.8"/>
+      <use href="#press-given-type" fill="#42344a" stroke="#35293e" stroke-width="2.8"/>
+    </g>
+    <g id="theme-last-name" stroke-linejoin="round" paint-order="stroke fill">
+      <use href="#press-family-type" transform="translate(5 5)" fill="#5b465e" stroke="#5b465e" stroke-width="3.7"/>
+      <use href="#press-family-type" fill="#f3c56d" stroke="#35293e" stroke-width="3.7"/>
+    </g>
+    <g id="theme-subtitle-art" stroke-linejoin="round">
+      <path d="M63 216l492-1-4 30-491 1Z" fill="#d6bdd5" stroke="#49364a" stroke-width="2.3"/>
+      <path d="M66 245l339-1-3 30-340 1Z" fill="#f7ddb0" stroke="#49364a" stroke-width="2.3"/>
+    </g>
+    <g id="theme-window-case" stroke-linejoin="round">
+      <path d="M60 302l679-1 5 4-1 488-679 2-5-5Z" fill="#9b7499" stroke="#392e43" stroke-width="3"/>
+      <rect x="57.5" y="297.5" width="682" height="494" rx="4" fill="#f8debd" stroke="#392e43" stroke-width="3.5"/>
+    </g>
+    <g id="theme-window-trim" stroke="#44334d" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M78 312h13l-3 12H75Z" fill="#e5a18e"/>
+      <path d="M97 312h13l-3 12H94Z" fill="#f0ce86"/>
+      <path d="M116 312h13l-3 12h-13Z" fill="#a1cbb6"/>
+      <path d="M696 313l-8 11m17-11-8 11m17-11-8 11" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+</svg>
